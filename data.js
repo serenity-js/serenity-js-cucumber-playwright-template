@@ -11,9 +11,9 @@ window.__SERENITY_REPORT_DATA__ = {
       "compromised": 0,
       "error": 0
     },
-    "duration": 2627,
-    "startedAt": "2026-08-20T12:53:57.211Z",
-    "finishedAt": "2026-08-20T12:53:59.838Z",
+    "duration": 3330,
+    "startedAt": "2026-12-31T18:39:53.865Z",
+    "finishedAt": "2026-12-31T18:39:57.195Z",
     "testRunner": "Cucumber"
   },
   "scenarios": [
@@ -21,8 +21,8 @@ window.__SERENITY_REPORT_DATA__ = {
       "name": "Using username and password to log in",
       "category": "Form-based authentication",
       "outcome": "SUCCESS",
-      "duration": 2627,
-      "startedAt": "2026-08-20T12:53:57.211Z",
+      "duration": 3330,
+      "startedAt": "2026-12-31T18:39:53.865Z",
       "source": {
         "path": "/__w/serenity-js-cucumber-playwright-template/serenity-js-cucumber-playwright-template/features/authentication/form-based_authentication.feature",
         "line": 24
@@ -45,9 +45,9 @@ window.__SERENITY_REPORT_DATA__ = {
       "executionHistory": [
         {
           "outcome": "SUCCESS",
-          "run": "2132",
-          "timestamp": "2026-08-20T12:53:57.211Z",
-          "duration": 2627,
+          "run": "2134",
+          "timestamp": "2026-12-31T18:39:53.865Z",
+          "duration": 3330,
           "activities": []
         }
       ],
@@ -95,20 +95,20 @@ window.__SERENITY_REPORT_DATA__ = {
               "outcome": "succeeded"
             },
             "outcome": "SUCCESS",
-            "duration": 1363,
+            "duration": 1664,
             "activities": [
               {
                 "name": "Given Alice starts with the \"Form Authentication\" example",
                 "outcome": "SUCCESS",
-                "duration": 968,
+                "duration": 1236,
                 "children": [
                   {
                     "name": "Alice navigates to \"/\"",
                     "outcome": "SUCCESS",
-                    "duration": 576,
+                    "duration": 782,
                     "children": [],
                     "type": "Interaction",
-                    "startedAt": "2026-08-20T12:53:55.864Z",
+                    "startedAt": "2026-12-31T18:39:52.213Z",
                     "location": {
                       "path": "/__w/serenity-js-cucumber-playwright-template/serenity-js-cucumber-playwright-template/features/step-definitions/the-internet.steps.ts",
                       "line": 16,
@@ -118,15 +118,15 @@ window.__SERENITY_REPORT_DATA__ = {
                   {
                     "name": "Alice picks example called Form Authentication",
                     "outcome": "SUCCESS",
-                    "duration": 351,
+                    "duration": 418,
                     "children": [
                       {
                         "name": "Alice clicks on the first of available examples where Text does equal \"Form Authentication\"",
                         "outcome": "SUCCESS",
-                        "duration": 340,
+                        "duration": 407,
                         "children": [],
                         "type": "Interaction",
-                        "startedAt": "2026-08-20T12:53:56.452Z",
+                        "startedAt": "2026-12-31T18:39:53.006Z",
                         "location": {
                           "path": "/__w/serenity-js-cucumber-playwright-template/serenity-js-cucumber-playwright-template/test/examples/PickExample.ts",
                           "line": 12,
@@ -135,7 +135,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       }
                     ],
                     "type": "Task",
-                    "startedAt": "2026-08-20T12:53:56.451Z",
+                    "startedAt": "2026-12-31T18:39:53.006Z",
                     "location": {
                       "path": "/__w/serenity-js-cucumber-playwright-template/serenity-js-cucumber-playwright-template/features/step-definitions/the-internet.steps.ts",
                       "line": 17,
@@ -144,7 +144,7 @@ window.__SERENITY_REPORT_DATA__ = {
                   }
                 ],
                 "type": "Task",
-                "startedAt": "2026-08-20T12:53:55.846Z",
+                "startedAt": "2026-12-31T18:39:52.199Z",
                 "location": {
                   "path": "/__w/serenity-js-cucumber-playwright-template/serenity-js-cucumber-playwright-template/features/authentication/form-based_authentication.feature",
                   "line": 8
@@ -153,20 +153,20 @@ window.__SERENITY_REPORT_DATA__ = {
               {
                 "name": "When she logs in using \"tomsmith\" and \"SuperSecretPassword!\"",
                 "outcome": "SUCCESS",
-                "duration": 272,
+                "duration": 319,
                 "children": [
                   {
                     "name": "Alice logs in as tomsmith",
                     "outcome": "SUCCESS",
-                    "duration": 249,
+                    "duration": 299,
                     "children": [
                       {
                         "name": "Alice enters \"tomsmith\" into username field",
                         "outcome": "SUCCESS",
-                        "duration": 34,
+                        "duration": 27,
                         "children": [],
                         "type": "Interaction",
-                        "startedAt": "2026-08-20T12:53:56.827Z",
+                        "startedAt": "2026-12-31T18:39:53.444Z",
                         "location": {
                           "path": "/__w/serenity-js-cucumber-playwright-template/serenity-js-cucumber-playwright-template/test/authentication/Authenticate.ts",
                           "line": 18,
@@ -179,7 +179,7 @@ window.__SERENITY_REPORT_DATA__ = {
                         "duration": 5,
                         "children": [],
                         "type": "Interaction",
-                        "startedAt": "2026-08-20T12:53:56.871Z",
+                        "startedAt": "2026-12-31T18:39:53.481Z",
                         "location": {
                           "path": "/__w/serenity-js-cucumber-playwright-template/serenity-js-cucumber-playwright-template/test/authentication/Authenticate.ts",
                           "line": 19,
@@ -189,10 +189,10 @@ window.__SERENITY_REPORT_DATA__ = {
                       {
                         "name": "Alice clicks on login button",
                         "outcome": "SUCCESS",
-                        "duration": 178,
+                        "duration": 237,
                         "children": [],
                         "type": "Interaction",
-                        "startedAt": "2026-08-20T12:53:56.887Z",
+                        "startedAt": "2026-12-31T18:39:53.496Z",
                         "location": {
                           "path": "/__w/serenity-js-cucumber-playwright-template/serenity-js-cucumber-playwright-template/test/authentication/Authenticate.ts",
                           "line": 20,
@@ -201,7 +201,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       }
                     ],
                     "type": "Task",
-                    "startedAt": "2026-08-20T12:53:56.826Z",
+                    "startedAt": "2026-12-31T18:39:53.444Z",
                     "location": {
                       "path": "/__w/serenity-js-cucumber-playwright-template/serenity-js-cucumber-playwright-template/features/step-definitions/the-internet.steps.ts",
                       "line": 23,
@@ -210,7 +210,7 @@ window.__SERENITY_REPORT_DATA__ = {
                   }
                 ],
                 "type": "Task",
-                "startedAt": "2026-08-20T12:53:56.814Z",
+                "startedAt": "2026-12-31T18:39:53.435Z",
                 "location": {
                   "path": "/__w/serenity-js-cucumber-playwright-template/serenity-js-cucumber-playwright-template/features/authentication/form-based_authentication.feature",
                   "line": 18
@@ -219,25 +219,25 @@ window.__SERENITY_REPORT_DATA__ = {
               {
                 "name": "Then she should see that authentication has succeeded",
                 "outcome": "SUCCESS",
-                "duration": 96,
+                "duration": 84,
                 "children": [
                   {
                     "name": "Alice verifies that authentication has succeeded",
                     "outcome": "SUCCESS",
-                    "duration": 74,
+                    "duration": 66,
                     "children": [
                       {
                         "name": "Alice verifies that flash alert is present",
                         "outcome": "SUCCESS",
-                        "duration": 51,
+                        "duration": 43,
                         "children": [
                           {
                             "name": "Alice ensures that flash message does become visible",
                             "outcome": "SUCCESS",
-                            "duration": 40,
+                            "duration": 32,
                             "children": [],
                             "type": "Interaction",
-                            "startedAt": "2026-08-20T12:53:57.098Z",
+                            "startedAt": "2026-12-31T18:39:53.761Z",
                             "location": {
                               "path": "/__w/serenity-js-cucumber-playwright-template/serenity-js-cucumber-playwright-template/features/step-definitions/the-internet.steps.ts",
                               "line": 36,
@@ -246,7 +246,7 @@ window.__SERENITY_REPORT_DATA__ = {
                           }
                         ],
                         "type": "Task",
-                        "startedAt": "2026-08-20T12:53:57.097Z",
+                        "startedAt": "2026-12-31T18:39:53.761Z",
                         "location": {
                           "path": "/__w/serenity-js-cucumber-playwright-template/serenity-js-cucumber-playwright-template/test/authentication/VerifyAuthentication.ts",
                           "line": 21,
@@ -259,7 +259,7 @@ window.__SERENITY_REPORT_DATA__ = {
                         "duration": 3,
                         "children": [],
                         "type": "Interaction",
-                        "startedAt": "2026-08-20T12:53:57.158Z",
+                        "startedAt": "2026-12-31T18:39:53.814Z",
                         "location": {
                           "path": "/__w/serenity-js-cucumber-playwright-template/serenity-js-cucumber-playwright-template/features/step-definitions/the-internet.steps.ts",
                           "line": 36,
@@ -268,7 +268,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       }
                     ],
                     "type": "Task",
-                    "startedAt": "2026-08-20T12:53:57.097Z",
+                    "startedAt": "2026-12-31T18:39:53.761Z",
                     "location": {
                       "path": "/__w/serenity-js-cucumber-playwright-template/serenity-js-cucumber-playwright-template/features/step-definitions/the-internet.steps.ts",
                       "line": 36,
@@ -277,7 +277,7 @@ window.__SERENITY_REPORT_DATA__ = {
                   }
                 ],
                 "type": "Task",
-                "startedAt": "2026-08-20T12:53:57.086Z",
+                "startedAt": "2026-12-31T18:39:53.754Z",
                 "location": {
                   "path": "/__w/serenity-js-cucumber-playwright-template/serenity-js-cucumber-playwright-template/features/authentication/form-based_authentication.feature",
                   "line": 19
@@ -293,20 +293,20 @@ window.__SERENITY_REPORT_DATA__ = {
               "outcome": "failed"
             },
             "outcome": "SUCCESS",
-            "duration": 1264,
+            "duration": 1666,
             "activities": [
               {
                 "name": "Given Alice starts with the \"Form Authentication\" example",
                 "outcome": "SUCCESS",
-                "duration": 885,
+                "duration": 1219,
                 "children": [
                   {
                     "name": "Alice navigates to \"/\"",
                     "outcome": "SUCCESS",
-                    "duration": 531,
+                    "duration": 804,
                     "children": [],
                     "type": "Interaction",
-                    "startedAt": "2026-08-20T12:53:57.219Z",
+                    "startedAt": "2026-12-31T18:39:53.870Z",
                     "location": {
                       "path": "/__w/serenity-js-cucumber-playwright-template/serenity-js-cucumber-playwright-template/features/step-definitions/the-internet.steps.ts",
                       "line": 16,
@@ -316,15 +316,15 @@ window.__SERENITY_REPORT_DATA__ = {
                   {
                     "name": "Alice picks example called Form Authentication",
                     "outcome": "SUCCESS",
-                    "duration": 326,
+                    "duration": 388,
                     "children": [
                       {
                         "name": "Alice clicks on the first of available examples where Text does equal \"Form Authentication\"",
                         "outcome": "SUCCESS",
-                        "duration": 316,
+                        "duration": 378,
                         "children": [],
                         "type": "Interaction",
-                        "startedAt": "2026-08-20T12:53:57.760Z",
+                        "startedAt": "2026-12-31T18:39:54.685Z",
                         "location": {
                           "path": "/__w/serenity-js-cucumber-playwright-template/serenity-js-cucumber-playwright-template/test/examples/PickExample.ts",
                           "line": 12,
@@ -333,7 +333,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       }
                     ],
                     "type": "Task",
-                    "startedAt": "2026-08-20T12:53:57.760Z",
+                    "startedAt": "2026-12-31T18:39:54.685Z",
                     "location": {
                       "path": "/__w/serenity-js-cucumber-playwright-template/serenity-js-cucumber-playwright-template/features/step-definitions/the-internet.steps.ts",
                       "line": 17,
@@ -342,7 +342,7 @@ window.__SERENITY_REPORT_DATA__ = {
                   }
                 ],
                 "type": "Task",
-                "startedAt": "2026-08-20T12:53:57.212Z",
+                "startedAt": "2026-12-31T18:39:53.865Z",
                 "location": {
                   "path": "/__w/serenity-js-cucumber-playwright-template/serenity-js-cucumber-playwright-template/features/authentication/form-based_authentication.feature",
                   "line": 8
@@ -351,20 +351,20 @@ window.__SERENITY_REPORT_DATA__ = {
               {
                 "name": "When she logs in using \"foobar\" and \"barfoo\"",
                 "outcome": "SUCCESS",
-                "duration": 263,
+                "duration": 345,
                 "children": [
                   {
                     "name": "Alice logs in as foobar",
                     "outcome": "SUCCESS",
-                    "duration": 240,
+                    "duration": 329,
                     "children": [
                       {
                         "name": "Alice enters \"foobar\" into username field",
                         "outcome": "SUCCESS",
-                        "duration": 22,
+                        "duration": 18,
                         "children": [],
                         "type": "Interaction",
-                        "startedAt": "2026-08-20T12:53:58.108Z",
+                        "startedAt": "2026-12-31T18:39:55.090Z",
                         "location": {
                           "path": "/__w/serenity-js-cucumber-playwright-template/serenity-js-cucumber-playwright-template/test/authentication/Authenticate.ts",
                           "line": 18,
@@ -374,10 +374,10 @@ window.__SERENITY_REPORT_DATA__ = {
                       {
                         "name": "Alice enters \"barfoo\" into password field",
                         "outcome": "SUCCESS",
-                        "duration": 6,
+                        "duration": 5,
                         "children": [],
                         "type": "Interaction",
-                        "startedAt": "2026-08-20T12:53:58.141Z",
+                        "startedAt": "2026-12-31T18:39:55.118Z",
                         "location": {
                           "path": "/__w/serenity-js-cucumber-playwright-template/serenity-js-cucumber-playwright-template/test/authentication/Authenticate.ts",
                           "line": 19,
@@ -387,10 +387,10 @@ window.__SERENITY_REPORT_DATA__ = {
                       {
                         "name": "Alice clicks on login button",
                         "outcome": "SUCCESS",
-                        "duration": 181,
+                        "duration": 274,
                         "children": [],
                         "type": "Interaction",
-                        "startedAt": "2026-08-20T12:53:58.157Z",
+                        "startedAt": "2026-12-31T18:39:55.134Z",
                         "location": {
                           "path": "/__w/serenity-js-cucumber-playwright-template/serenity-js-cucumber-playwright-template/test/authentication/Authenticate.ts",
                           "line": 20,
@@ -399,7 +399,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       }
                     ],
                     "type": "Task",
-                    "startedAt": "2026-08-20T12:53:58.108Z",
+                    "startedAt": "2026-12-31T18:39:55.090Z",
                     "location": {
                       "path": "/__w/serenity-js-cucumber-playwright-template/serenity-js-cucumber-playwright-template/features/step-definitions/the-internet.steps.ts",
                       "line": 23,
@@ -408,7 +408,7 @@ window.__SERENITY_REPORT_DATA__ = {
                   }
                 ],
                 "type": "Task",
-                "startedAt": "2026-08-20T12:53:58.097Z",
+                "startedAt": "2026-12-31T18:39:55.084Z",
                 "location": {
                   "path": "/__w/serenity-js-cucumber-playwright-template/serenity-js-cucumber-playwright-template/features/authentication/form-based_authentication.feature",
                   "line": 18
@@ -417,25 +417,25 @@ window.__SERENITY_REPORT_DATA__ = {
               {
                 "name": "Then she should see that authentication has failed",
                 "outcome": "SUCCESS",
-                "duration": 92,
+                "duration": 80,
                 "children": [
                   {
                     "name": "Alice verifies that authentication has failed",
                     "outcome": "SUCCESS",
-                    "duration": 73,
+                    "duration": 65,
                     "children": [
                       {
                         "name": "Alice verifies that flash alert is present",
                         "outcome": "SUCCESS",
-                        "duration": 49,
+                        "duration": 42,
                         "children": [
                           {
                             "name": "Alice ensures that flash message does become visible",
                             "outcome": "SUCCESS",
-                            "duration": 39,
+                            "duration": 31,
                             "children": [],
                             "type": "Interaction",
-                            "startedAt": "2026-08-20T12:53:58.369Z",
+                            "startedAt": "2026-12-31T18:39:55.435Z",
                             "location": {
                               "path": "/__w/serenity-js-cucumber-playwright-template/serenity-js-cucumber-playwright-template/features/step-definitions/the-internet.steps.ts",
                               "line": 36,
@@ -444,7 +444,7 @@ window.__SERENITY_REPORT_DATA__ = {
                           }
                         ],
                         "type": "Task",
-                        "startedAt": "2026-08-20T12:53:58.369Z",
+                        "startedAt": "2026-12-31T18:39:55.435Z",
                         "location": {
                           "path": "/__w/serenity-js-cucumber-playwright-template/serenity-js-cucumber-playwright-template/test/authentication/VerifyAuthentication.ts",
                           "line": 27,
@@ -454,10 +454,10 @@ window.__SERENITY_REPORT_DATA__ = {
                       {
                         "name": "Alice ensures that the text of flash message does include \"Your username is invalid!\"",
                         "outcome": "SUCCESS",
-                        "duration": 3,
+                        "duration": 2,
                         "children": [],
                         "type": "Interaction",
-                        "startedAt": "2026-08-20T12:53:58.429Z",
+                        "startedAt": "2026-12-31T18:39:55.487Z",
                         "location": {
                           "path": "/__w/serenity-js-cucumber-playwright-template/serenity-js-cucumber-playwright-template/features/step-definitions/the-internet.steps.ts",
                           "line": 36,
@@ -466,7 +466,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       }
                     ],
                     "type": "Task",
-                    "startedAt": "2026-08-20T12:53:58.369Z",
+                    "startedAt": "2026-12-31T18:39:55.435Z",
                     "location": {
                       "path": "/__w/serenity-js-cucumber-playwright-template/serenity-js-cucumber-playwright-template/features/step-definitions/the-internet.steps.ts",
                       "line": 36,
@@ -475,7 +475,7 @@ window.__SERENITY_REPORT_DATA__ = {
                   }
                 ],
                 "type": "Task",
-                "startedAt": "2026-08-20T12:53:58.360Z",
+                "startedAt": "2026-12-31T18:39:55.430Z",
                 "location": {
                   "path": "/__w/serenity-js-cucumber-playwright-template/serenity-js-cucumber-playwright-template/features/authentication/form-based_authentication.feature",
                   "line": 19
@@ -489,8 +489,8 @@ window.__SERENITY_REPORT_DATA__ = {
   ],
   "history": [
     {
-      "timestamp": "2026-08-20T12:53:57.211Z",
-      "duration": 2627,
+      "timestamp": "2026-12-31T18:39:53.865Z",
+      "duration": 3330,
       "outcomes": {
         "passed": 1,
         "failed": 0,
@@ -499,13 +499,13 @@ window.__SERENITY_REPORT_DATA__ = {
         "compromised": 0,
         "error": 0
       },
-      "label": "2132",
-      "slowest": 2627,
-      "fastest": 2627,
-      "average": 2627,
-      "commit": "622f218c1d857a2e8024540683472aa102daed6b",
+      "label": "2134",
+      "slowest": 3330,
+      "fastest": 3330,
+      "average": 3330,
+      "commit": "053d2008ca793ed576a2a493499ae112f1203df9",
       "branch": "main",
-      "ciJobUrl": "https://github.com/serenity-js/serenity-js-cucumber-playwright-template/actions/runs/32371157356",
+      "ciJobUrl": "https://github.com/serenity-js/serenity-js-cucumber-playwright-template/actions/runs/53018417795",
       "repositoryUrl": "https://github.com/serenity-js/serenity-js-cucumber-playwright-template",
       "score": {
         "confidence": 100,
@@ -548,7 +548,7 @@ window.__SERENITY_REPORT_DATA__ = {
     "nodeVersion": "v24.19.0",
     "os": {
       "name": "linux",
-      "version": "6.17.0-1022-azure",
+      "version": "7.0.0-1021-aws",
       "arch": "x64"
     },
     "serenityVersion": "3.45.8",
@@ -559,12 +559,12 @@ window.__SERENITY_REPORT_DATA__ = {
     "browsers": [],
     "ci": {
       "provider": "GitHub Actions",
-      "buildNumber": "2132",
+      "buildNumber": "2134",
       "branch": "main",
-      "commit": "622f218c1d857a2e8024540683472aa102daed6b",
-      "commitMessage": "Merge pull request #613 from serenity-js/fix/report-link-url",
-      "commitAuthor": "Jan Molak",
-      "jobUrl": "https://github.com/serenity-js/serenity-js-cucumber-playwright-template/actions/runs/32371157356",
+      "commit": "053d2008ca793ed576a2a493499ae112f1203df9",
+      "commitMessage": "chore(deps): declare tiny-types ^2.2.0 (#614)",
+      "commitAuthor": "Serenity/JS Agent",
+      "jobUrl": "https://github.com/serenity-js/serenity-js-cucumber-playwright-template/actions/runs/53018417795",
       "workflow": "build",
       "repositoryUrl": "https://github.com/serenity-js/serenity-js-cucumber-playwright-template",
       "triggeredBy": "jan-molak"

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "startedAt": "2026-08-20T12:53:57.211Z",
-  "finishedAt": "2026-08-20T12:53:59.838Z",
+  "startedAt": "2026-12-31T18:39:53.865Z",
+  "finishedAt": "2026-12-31T18:39:57.195Z",
   "outcomes": {
     "passed": 1,
     "failed": 0,
@@ -17,8 +17,8 @@
       "outcome": {
         "code": 64
       },
-      "duration": 2627,
-      "startedAt": "2026-08-20T12:53:57.211Z",
+      "duration": 3330,
+      "startedAt": "2026-12-31T18:39:53.865Z",
       "source": {
         "path": "/__w/serenity-js-cucumber-playwright-template/serenity-js-cucumber-playwright-template/features/authentication/form-based_authentication.feature",
         "line": 24
@@ -84,7 +84,7 @@
             "outcome": {
               "code": 64
             },
-            "duration": 1363,
+            "duration": 1664,
             "activities": [
               {
                 "type": "Task",
@@ -92,8 +92,8 @@
                 "outcome": {
                   "code": 64
                 },
-                "duration": 968,
-                "startedAt": "2026-08-20T12:53:55.846Z",
+                "duration": 1236,
+                "startedAt": "2026-12-31T18:39:52.199Z",
                 "children": [
                   {
                     "type": "Interaction",
@@ -101,8 +101,8 @@
                     "outcome": {
                       "code": 64
                     },
-                    "duration": 576,
-                    "startedAt": "2026-08-20T12:53:55.864Z",
+                    "duration": 782,
+                    "startedAt": "2026-12-31T18:39:52.213Z",
                     "children": [],
                     "location": {
                       "path": "/__w/serenity-js-cucumber-playwright-template/serenity-js-cucumber-playwright-template/features/step-definitions/the-internet.steps.ts",
@@ -116,8 +116,8 @@
                     "outcome": {
                       "code": 64
                     },
-                    "duration": 351,
-                    "startedAt": "2026-08-20T12:53:56.451Z",
+                    "duration": 418,
+                    "startedAt": "2026-12-31T18:39:53.006Z",
                     "children": [
                       {
                         "type": "Interaction",
@@ -125,8 +125,8 @@
                         "outcome": {
                           "code": 64
                         },
-                        "duration": 340,
-                        "startedAt": "2026-08-20T12:53:56.452Z",
+                        "duration": 407,
+                        "startedAt": "2026-12-31T18:39:53.006Z",
                         "children": [],
                         "location": {
                           "path": "/__w/serenity-js-cucumber-playwright-template/serenity-js-cucumber-playwright-template/test/examples/PickExample.ts",
@@ -153,8 +153,8 @@
                 "outcome": {
                   "code": 64
                 },
-                "duration": 272,
-                "startedAt": "2026-08-20T12:53:56.814Z",
+                "duration": 319,
+                "startedAt": "2026-12-31T18:39:53.435Z",
                 "children": [
                   {
                     "type": "Task",
@@ -162,8 +162,8 @@
                     "outcome": {
                       "code": 64
                     },
-                    "duration": 249,
-                    "startedAt": "2026-08-20T12:53:56.826Z",
+                    "duration": 299,
+                    "startedAt": "2026-12-31T18:39:53.444Z",
                     "children": [
                       {
                         "type": "Interaction",
@@ -171,8 +171,8 @@
                         "outcome": {
                           "code": 64
                         },
-                        "duration": 34,
-                        "startedAt": "2026-08-20T12:53:56.827Z",
+                        "duration": 27,
+                        "startedAt": "2026-12-31T18:39:53.444Z",
                         "children": [],
                         "location": {
                           "path": "/__w/serenity-js-cucumber-playwright-template/serenity-js-cucumber-playwright-template/test/authentication/Authenticate.ts",
@@ -187,7 +187,7 @@
                           "code": 64
                         },
                         "duration": 5,
-                        "startedAt": "2026-08-20T12:53:56.871Z",
+                        "startedAt": "2026-12-31T18:39:53.481Z",
                         "children": [],
                         "location": {
                           "path": "/__w/serenity-js-cucumber-playwright-template/serenity-js-cucumber-playwright-template/test/authentication/Authenticate.ts",
@@ -201,8 +201,8 @@
                         "outcome": {
                           "code": 64
                         },
-                        "duration": 178,
-                        "startedAt": "2026-08-20T12:53:56.887Z",
+                        "duration": 237,
+                        "startedAt": "2026-12-31T18:39:53.496Z",
                         "children": [],
                         "location": {
                           "path": "/__w/serenity-js-cucumber-playwright-template/serenity-js-cucumber-playwright-template/test/authentication/Authenticate.ts",
@@ -229,8 +229,8 @@
                 "outcome": {
                   "code": 64
                 },
-                "duration": 96,
-                "startedAt": "2026-08-20T12:53:57.086Z",
+                "duration": 84,
+                "startedAt": "2026-12-31T18:39:53.754Z",
                 "children": [
                   {
                     "type": "Task",
@@ -238,8 +238,8 @@
                     "outcome": {
                       "code": 64
                     },
-                    "duration": 74,
-                    "startedAt": "2026-08-20T12:53:57.097Z",
+                    "duration": 66,
+                    "startedAt": "2026-12-31T18:39:53.761Z",
                     "children": [
                       {
                         "type": "Task",
@@ -247,8 +247,8 @@
                         "outcome": {
                           "code": 64
                         },
-                        "duration": 51,
-                        "startedAt": "2026-08-20T12:53:57.097Z",
+                        "duration": 43,
+                        "startedAt": "2026-12-31T18:39:53.761Z",
                         "children": [
                           {
                             "type": "Interaction",
@@ -256,8 +256,8 @@
                             "outcome": {
                               "code": 64
                             },
-                            "duration": 40,
-                            "startedAt": "2026-08-20T12:53:57.098Z",
+                            "duration": 32,
+                            "startedAt": "2026-12-31T18:39:53.761Z",
                             "children": [],
                             "location": {
                               "path": "/__w/serenity-js-cucumber-playwright-template/serenity-js-cucumber-playwright-template/features/step-definitions/the-internet.steps.ts",
@@ -279,7 +279,7 @@
                           "code": 64
                         },
                         "duration": 3,
-                        "startedAt": "2026-08-20T12:53:57.158Z",
+                        "startedAt": "2026-12-31T18:39:53.814Z",
                         "children": [],
                         "location": {
                           "path": "/__w/serenity-js-cucumber-playwright-template/serenity-js-cucumber-playwright-template/features/step-definitions/the-internet.steps.ts",
@@ -312,7 +312,7 @@
             "outcome": {
               "code": 64
             },
-            "duration": 1264,
+            "duration": 1666,
             "activities": [
               {
                 "type": "Task",
@@ -320,8 +320,8 @@
                 "outcome": {
                   "code": 64
                 },
-                "duration": 885,
-                "startedAt": "2026-08-20T12:53:57.212Z",
+                "duration": 1219,
+                "startedAt": "2026-12-31T18:39:53.865Z",
                 "children": [
                   {
                     "type": "Interaction",
@@ -329,8 +329,8 @@
                     "outcome": {
                       "code": 64
                     },
-                    "duration": 531,
-                    "startedAt": "2026-08-20T12:53:57.219Z",
+                    "duration": 804,
+                    "startedAt": "2026-12-31T18:39:53.870Z",
                     "children": [],
                     "location": {
                       "path": "/__w/serenity-js-cucumber-playwright-template/serenity-js-cucumber-playwright-template/features/step-definitions/the-internet.steps.ts",
@@ -344,8 +344,8 @@
                     "outcome": {
                       "code": 64
                     },
-                    "duration": 326,
-                    "startedAt": "2026-08-20T12:53:57.760Z",
+                    "duration": 388,
+                    "startedAt": "2026-12-31T18:39:54.685Z",
                     "children": [
                       {
                         "type": "Interaction",
@@ -353,8 +353,8 @@
                         "outcome": {
                           "code": 64
                         },
-                        "duration": 316,
-                        "startedAt": "2026-08-20T12:53:57.760Z",
+                        "duration": 378,
+                        "startedAt": "2026-12-31T18:39:54.685Z",
                         "children": [],
                         "location": {
                           "path": "/__w/serenity-js-cucumber-playwright-template/serenity-js-cucumber-playwright-template/test/examples/PickExample.ts",
@@ -381,8 +381,8 @@
                 "outcome": {
                   "code": 64
                 },
-                "duration": 263,
-                "startedAt": "2026-08-20T12:53:58.097Z",
+                "duration": 345,
+                "startedAt": "2026-12-31T18:39:55.084Z",
                 "children": [
                   {
                     "type": "Task",
@@ -390,8 +390,8 @@
                     "outcome": {
                       "code": 64
                     },
-                    "duration": 240,
-                    "startedAt": "2026-08-20T12:53:58.108Z",
+                    "duration": 329,
+                    "startedAt": "2026-12-31T18:39:55.090Z",
                     "children": [
                       {
                         "type": "Interaction",
@@ -399,8 +399,8 @@
                         "outcome": {
                           "code": 64
                         },
-                        "duration": 22,
-                        "startedAt": "2026-08-20T12:53:58.108Z",
+                        "duration": 18,
+                        "startedAt": "2026-12-31T18:39:55.090Z",
                         "children": [],
                         "location": {
                           "path": "/__w/serenity-js-cucumber-playwright-template/serenity-js-cucumber-playwright-template/test/authentication/Authenticate.ts",
@@ -414,8 +414,8 @@
                         "outcome": {
                           "code": 64
                         },
-                        "duration": 6,
-                        "startedAt": "2026-08-20T12:53:58.141Z",
+                        "duration": 5,
+                        "startedAt": "2026-12-31T18:39:55.118Z",
                         "children": [],
                         "location": {
                           "path": "/__w/serenity-js-cucumber-playwright-template/serenity-js-cucumber-playwright-template/test/authentication/Authenticate.ts",
@@ -429,8 +429,8 @@
                         "outcome": {
                           "code": 64
                         },
-                        "duration": 181,
-                        "startedAt": "2026-08-20T12:53:58.157Z",
+                        "duration": 274,
+                        "startedAt": "2026-12-31T18:39:55.134Z",
                         "children": [],
                         "location": {
                           "path": "/__w/serenity-js-cucumber-playwright-template/serenity-js-cucumber-playwright-template/test/authentication/Authenticate.ts",
@@ -457,8 +457,8 @@
                 "outcome": {
                   "code": 64
                 },
-                "duration": 92,
-                "startedAt": "2026-08-20T12:53:58.360Z",
+                "duration": 80,
+                "startedAt": "2026-12-31T18:39:55.430Z",
                 "children": [
                   {
                     "type": "Task",
@@ -466,8 +466,8 @@
                     "outcome": {
                       "code": 64
                     },
-                    "duration": 73,
-                    "startedAt": "2026-08-20T12:53:58.369Z",
+                    "duration": 65,
+                    "startedAt": "2026-12-31T18:39:55.435Z",
                     "children": [
                       {
                         "type": "Task",
@@ -475,8 +475,8 @@
                         "outcome": {
                           "code": 64
                         },
-                        "duration": 49,
-                        "startedAt": "2026-08-20T12:53:58.369Z",
+                        "duration": 42,
+                        "startedAt": "2026-12-31T18:39:55.435Z",
                         "children": [
                           {
                             "type": "Interaction",
@@ -484,8 +484,8 @@
                             "outcome": {
                               "code": 64
                             },
-                            "duration": 39,
-                            "startedAt": "2026-08-20T12:53:58.369Z",
+                            "duration": 31,
+                            "startedAt": "2026-12-31T18:39:55.435Z",
                             "children": [],
                             "location": {
                               "path": "/__w/serenity-js-cucumber-playwright-template/serenity-js-cucumber-playwright-template/features/step-definitions/the-internet.steps.ts",
@@ -506,8 +506,8 @@
                         "outcome": {
                           "code": 64
                         },
-                        "duration": 3,
-                        "startedAt": "2026-08-20T12:53:58.429Z",
+                        "duration": 2,
+                        "startedAt": "2026-12-31T18:39:55.487Z",
                         "children": [],
                         "location": {
                           "path": "/__w/serenity-js-cucumber-playwright-template/serenity-js-cucumber-playwright-template/features/step-definitions/the-internet.steps.ts",
@@ -556,18 +556,18 @@
     "nodeVersion": "v24.19.0",
     "os": {
       "name": "linux",
-      "version": "6.17.0-1022-azure",
+      "version": "7.0.0-1021-aws",
       "arch": "x64"
     },
     "serenityVersion": "3.45.8",
     "runtime": {
       "provider": "GitHub Actions",
-      "buildNumber": "2132",
+      "buildNumber": "2134",
       "branch": "main",
-      "commit": "622f218c1d857a2e8024540683472aa102daed6b",
-      "commitMessage": "Merge pull request #613 from serenity-js/fix/report-link-url",
-      "commitAuthor": "Jan Molak",
-      "jobUrl": "https://github.com/serenity-js/serenity-js-cucumber-playwright-template/actions/runs/32371157356",
+      "commit": "053d2008ca793ed576a2a493499ae112f1203df9",
+      "commitMessage": "chore(deps): declare tiny-types ^2.2.0 (#614)",
+      "commitAuthor": "Serenity/JS Agent",
+      "jobUrl": "https://github.com/serenity-js/serenity-js-cucumber-playwright-template/actions/runs/53018417795",
       "workflow": "build",
       "repositoryUrl": "https://github.com/serenity-js/serenity-js-cucumber-playwright-template",
       "triggeredBy": "jan-molak"
@@ -575,7 +575,7 @@
     "projectName": "serenity-js-cucumber-playwright-template",
     "packageManager": "npm"
   },
-  "testRunId": "2132",
+  "testRunId": "2134",
   "moduleId": "serenity-js-cucumber-playwright-template",
   "attempt": 1
 }
